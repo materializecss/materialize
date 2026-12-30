@@ -43,9 +43,9 @@
     "test:watch": "vitest",
     "build": "rollup --config rollup.config.ts --configPlugin @rollup/plugin-typescript",
     "build-examples": "examples/compile.sh",
-    "release": "npm run lint && npm run build -- --environment BUILD:release && node compress.mjs",
+    "release": "npm run lint && npm run build -- --environment BUILD:release",
     "preversion": "npm run lint && npm test",
-    "version": "npm run build -- --environment BUILD:release && node compress.mjs && git add .",
+    "version": "npm run build -- --environment BUILD:release && git add .",
     "demo": "live-server --no-browser"
   },
   "lint-staged": {
@@ -59,10 +59,9 @@
     "@rollup/plugin-terser": "^1.0.0",
     "@rollup/plugin-typescript": "^11.1.6",
     "@types/node": "^20.5.2",
-    "archiver": "^7.0.1",
     "autoprefixer": "^10.4.21",
     "eslint": "^9.10.0",
-    "happy-dom": "^20.11.1",
+    "happy-dom": "^21.0.4",
     "normalize.css": "^8.0.1",
     "postcss": "^8.4.49",
     "rollup": "^4.59.0",
